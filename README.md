@@ -1,5 +1,15 @@
 # 👋 Hello, World! 
 I'm Melissa a creative python dev and data analyst with business and heavy math background.
+👩‍💻 Mechatronics Engineer & IT Master with 4+ years of experience in the full Data Science lifecycle — from managing and processing large datasets to generating actionable insights.
+
+⚙️ Skilled in designing and automating ETL pipelines, and developing Python 🐍 and R 📊 scripts for data cleaning, analysis, and modeling.
+
+🗄️ Strong command of SQL and proven expertise in data visualization using Tableau 📈 and Power BI 📊.
+
+🔍 Expert at analyzing complex problems and translating technical findings into clear, business-ready insights — enabling me to lead data projects and communicate results effectively to diverse audiences.
+
+🤖 Experienced in statistical analysis and predictive modeling, identifying key patterns and trends to transform data into strategic solutions.
+
 ---
 
 ## 🌟 About Me
